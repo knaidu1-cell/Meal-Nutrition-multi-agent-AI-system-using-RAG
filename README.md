@@ -1,1 +1,3 @@
 # Meal-Nutrition-multi-agent-AI-system-using-RAG
+
+This project is an AI-powered personalized meal planning system built using a Retrieval-Augmented Generation (RAG) architecture. It processes 8,000+ recipes from a Kaggle dataset, applying data cleaning and feature engineering to enable efficient retrieval. The system uses vector embeddings and ChromaDB for semantic search to retrieve relevant recipes based on user dietary preferences. A multi-agent framework performs nutrition analysis, generates customized meal plans, and automatically creates grocery lists, providing an end-to-end solution that converts user inputs into practical weekly meal plans.
