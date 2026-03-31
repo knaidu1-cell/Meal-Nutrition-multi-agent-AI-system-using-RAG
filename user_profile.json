@@ -1,0 +1,21 @@
+{
+  "name": "User",
+  "dietary_restrictions": [
+    "vegetarian"
+  ],
+  "allergens": [],
+  "disliked_ingredients": [],
+  "preferred_cuisines": [
+    "Continental",
+    "Fusion"
+  ],
+  "preferred_courses": [
+    "Lunch",
+    "Snack"
+  ],
+  "cooking_skill": "medium",
+  "household_size": 2,
+  "max_cook_time": 25,
+  "min_protein": 20,
+  "max_calories": 500
+}
